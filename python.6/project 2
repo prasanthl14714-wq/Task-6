@@ -1,0 +1,50 @@
+class User:
+    def register(self):
+        print("User registered")
+
+    def login(self):
+        print("User logged in")
+
+
+class Student(User):
+    def student_greet(self):
+        print("Hello Student")
+
+
+class Faculty(User):
+    def faculty_greet(self):
+        print("Hello Faculty")
+
+
+class TempFaculty(Faculty):
+    def tempFaculty_greet(self):
+        print("Hello Temp Faculty")
+
+
+
+
+print("---- Student Object ----")
+s = Student()
+s.register()          
+s.login()             
+s.student_greet()     
+
+print("\n---- Faculty Object ----")
+f = Faculty()
+f.register()          
+f.login()             
+f.faculty_greet()     
+
+print("\n---- TempFaculty Object ----")
+t = TempFaculty()
+t.register()          
+t.login()             
+t.faculty_greet()     
+t.tempFaculty_greet() 
+
+
+
+print("\n---- Parent Object ----")
+u = User()
+u.register()
+u.login()

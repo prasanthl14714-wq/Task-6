@@ -1,0 +1,15 @@
+class User:
+    users_count = 0   
+
+    def __init__(self, username, pwd):
+        self.__username = username   
+        self.__pwd = pwd
+        User.users_count += 1
+
+    def get_user(self):
+        return self.__username
+
+    
+    def register(self):
+        print("registered")
+        return self
